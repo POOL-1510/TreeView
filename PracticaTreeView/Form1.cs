@@ -7,6 +7,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using static System.Windows.Forms.VisualStyles.VisualStyleElement;
 
 namespace PracticaTreeView
 {
@@ -57,6 +58,25 @@ namespace PracticaTreeView
         {
             if (e.Node != null)
                 lblSeleccion.Text = "Elemento seleccionado: " + e.Node.Text;
+        }
+
+        private void btnRaiz_Click(object sender, EventArgs e)
+        {
+            string nombreNodo = txtAsignatura.Text.Trim();
+
+            if (string.IsNullOrEmpty(nombreNodo))
+            {
+                MessageBox.Show("Escribe un nombre para la raíz.", "Aviso", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                txtAsignatura.Focus();
+                return;
+            }
+
+            // Agrega el elemento directamente como nodo raíz del TreeView
+            tvAsignaturas.Nodes.Add(nombreNodo);
+
+            // Limpia el cuadro de texto y devuelve el foco para seguir escribiendo
+            txtAsignatura.Clear();
+            txtAsignatura.Focus();
         }
     }
 }

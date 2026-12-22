@@ -35,6 +35,7 @@
             this.lblSeleccion = new System.Windows.Forms.Label();
             this.lblNombre = new System.Windows.Forms.Label();
             this.btnContraer = new System.Windows.Forms.Button();
+            this.btnRaiz = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // tvAsignaturas
@@ -100,11 +101,22 @@
             this.btnContraer.UseVisualStyleBackColor = true;
             this.btnContraer.Click += new System.EventHandler(this.btnContraer_Click);
             // 
+            // btnRaiz
+            // 
+            this.btnRaiz.Location = new System.Drawing.Point(559, 377);
+            this.btnRaiz.Name = "btnRaiz";
+            this.btnRaiz.Size = new System.Drawing.Size(95, 23);
+            this.btnRaiz.TabIndex = 7;
+            this.btnRaiz.Text = "Añadir Raiz";
+            this.btnRaiz.UseVisualStyleBackColor = true;
+            this.btnRaiz.Click += new System.EventHandler(this.btnRaiz_Click);
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 450);
+            this.Controls.Add(this.btnRaiz);
             this.Controls.Add(this.btnContraer);
             this.Controls.Add(this.lblNombre);
             this.Controls.Add(this.lblSeleccion);
@@ -128,6 +140,7 @@
         private System.Windows.Forms.Label lblSeleccion;
         private System.Windows.Forms.Label lblNombre;
         private System.Windows.Forms.Button btnContraer;
+        private System.Windows.Forms.Button btnRaiz;
     }
 }
 
